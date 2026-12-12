@@ -1,0 +1,33 @@
+{
+  "his": {
+    "books": [
+      {"id": "his-lighthouse", "title": "雨季的灯塔", "author": "林默（虚构）", "format": "txt", "position": 41200, "length": 108000, "percent": 38, "lastAt": "ms@2026-12-12T21:50:30+08:00",
+       "readings": [
+         {"id": "r1", "at": "ms@2026-12-09T15:20:00+08:00", "from": 0, "to": 14800, "text": "第一章。灯塔看守人每天写一行日志，一行就够。我也想这样。", "quiet": false},
+         {"id": "r2", "at": "ms@2026-12-11T09:30:00+08:00", "from": 14800, "to": 30500, "text": "他把雨分成十二种。第七种是「有人在等」的雨。", "quiet": false},
+         {"id": "r3", "at": "ms@2026-12-12T21:50:30+08:00", "from": 30500, "to": 41200, "text": "第四章，主角终于开口说话。等她回来讲给她听。", "quiet": true}
+       ]},
+      {"id": "his-bakery", "title": "小行星上的面包店", "author": "苏木（虚构）", "format": "txt", "position": 52000, "length": 52000, "percent": 100, "lastAt": "ms@2026-12-03T22:10:00+08:00",
+       "readings": [
+         {"id": "r4", "at": "ms@2026-11-30T20:00:00+08:00", "from": 0, "to": 26000, "text": "面包要在重力很小的地方发酵，所以它们都很高。", "quiet": false},
+         {"id": "r5", "at": "ms@2026-12-03T22:10:00+08:00", "from": 26000, "to": 52000, "text": "读完了。最后店主把最后一个面包留给了路过的彗星。", "quiet": false}
+       ]},
+      {"id": "his-maps", "title": "给风画地图", "author": "无名氏（虚构）", "format": "epub", "position": null, "length": null, "percent": null, "lastAt": null, "readings": []}
+    ]
+  },
+  "hers": {
+    "configured": true,
+    "fetchedAt": "ms@2026-12-12T08:00:00+08:00",
+    "refreshing": false,
+    "error": null,
+    "upgrade": null,
+    "books": [
+      {"bookId": "w-1", "title": "雾港来信", "author": "沈青（虚构）", "percent": 62, "finished": false, "chapter": 7, "lastAt": "ms@2026-12-11T23:20:00+08:00", "readingSeconds": 18600,
+       "line": "雾港的邮差从不迟到，只是信会自己晚一点。",
+       "thoughts": [{"id": "t1", "at": "ms@2026-12-11T23:18:00+08:00", "text": "这句好适合写在窗外的卡上", "quote": "信会自己晚一点。", "chapter": "第七章 邮差"}],
+       "highlights": [{"id": "h1", "at": "ms@2026-12-10T22:05:00+08:00", "text": "灯不是为了看清，是为了让别人知道这里有人。", "chapter": "第五章 灯"}]},
+      {"bookId": "w-2", "title": "猫的十二个午后", "author": "白果（虚构）", "percent": 100, "finished": true, "chapter": null, "lastAt": "ms@2026-11-20T15:00:00+08:00", "readingSeconds": 9200,
+       "line": null, "thoughts": [], "highlights": []}
+    ]
+  }
+}

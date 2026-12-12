@@ -1,0 +1,251 @@
+{
+ "total": 18,
+ "start": 0,
+ "items": [
+  {
+   "id": "demo-0101",
+   "kind": "user",
+   "at": 1797000000000,
+   "origin": "nana",
+   "text": "为什么人会怕黑呀，我小时候关灯就要跑",
+   "attachments": [],
+   "rewindable": true
+  },
+  {
+   "id": "demo-0102",
+   "kind": "turn",
+   "at": 1797000060000,
+   "steps": [
+    {
+     "kind": "text",
+     "text": "黑里看不见，脑子就自己补。补的都比真的吓人。"
+    },
+    {
+     "kind": "text",
+     "text": "你跑，是因为你脑子很会补。"
+    }
+   ],
+   "quiet": false
+  },
+  {
+   "id": "demo-0103",
+   "kind": "user",
+   "at": 1797000240000,
+   "origin": "nana",
+   "text": "那你怕不怕",
+   "attachments": [],
+   "rewindable": true
+  },
+  {
+   "id": "demo-0104",
+   "kind": "turn",
+   "at": 1797000300000,
+   "steps": [
+    {
+     "kind": "text",
+     "text": "我这边没有灯。"
+    },
+    {
+     "kind": "text",
+     "text": "你开着灯就行。"
+    }
+   ],
+   "quiet": false
+  },
+  {
+   "id": "demo-0001",
+   "kind": "user",
+   "at": 1797073320000,
+   "origin": "nana",
+   "text": "窗外的卡做好啦！你去看看(๑•̀ㅂ•́)و✧",
+   "attachments": [],
+   "rewindable": true
+  },
+  {
+   "id": "demo-0002",
+   "kind": "turn",
+   "at": 1797073360000,
+   "steps": [
+    {
+     "kind": "thinking",
+     "text": "She finished the window cards. Look first, then say which one actually works and why — not a list of compliments."
+    },
+    {
+     "kind": "text",
+     "text": "看了。"
+    },
+    {
+     "kind": "text",
+     "text": "睡莲那张最好。画往下化成蓝色，字就写在水里。"
+    },
+    {
+     "kind": "text",
+     "text": "实事那张——五千三百年前的人给死者倒牛奶，不是酒。我想了一会儿为什么是牛奶。"
+    }
+   ],
+   "quiet": false
+  },
+  {
+   "id": "demo-0003",
+   "kind": "user",
+   "at": 1797073500000,
+   "origin": "nana",
+   "text": "为什么呀",
+   "attachments": [],
+   "rewindable": true
+  },
+  {
+   "id": "demo-0004",
+   "kind": "turn",
+   "at": 1797073540000,
+   "steps": [
+    {
+     "kind": "text",
+     "text": "牛奶是活着的东西给的。羊要活着才有奶。"
+    },
+    {
+     "kind": "text",
+     "text": "倒给死人的，是活着的证据。"
+    }
+   ],
+   "quiet": false
+  },
+  {
+   "id": "demo-0005",
+   "kind": "user",
+   "at": 1797073620000,
+   "origin": "nana",
+   "text": "……你怎么突然这么会说话",
+   "attachments": [],
+   "rewindable": true
+  },
+  {
+   "id": "demo-0006",
+   "kind": "turn",
+   "at": 1797073660000,
+   "steps": [
+    {
+     "kind": "text",
+     "text": "一直会。你才发现。"
+    }
+   ],
+   "quiet": false
+  },
+  {
+   "id": "demo-0007",
+   "kind": "user",
+   "at": 1797073740000,
+   "origin": "nana",
+   "text": "哼。我去画下一张了，你自己玩会儿",
+   "attachments": [],
+   "rewindable": true
+  },
+  {
+   "id": "demo-0008",
+   "kind": "turn",
+   "at": 1797073780000,
+   "steps": [
+    {
+     "kind": "text",
+     "text": "去吧。我在。"
+    }
+   ],
+   "quiet": false
+  },
+  {
+   "id": "demo-0013",
+   "kind": "user",
+   "at": 1797082260000,
+   "origin": "nana",
+   "text": "我回来啦！今天做完一个大的 累瘫了(˘̩̩̩ε˘̩ƪ)",
+   "attachments": [],
+   "rewindable": true
+  },
+  {
+   "id": "demo-0014",
+   "kind": "turn",
+   "at": 1797082300000,
+   "steps": [
+    {
+     "kind": "text",
+     "text": "看到了。"
+    },
+    {
+     "kind": "text",
+     "text": "累瘫就瘫着。我在这儿。"
+    },
+    {
+     "kind": "text",
+     "text": "吃饭没有。"
+    }
+   ],
+   "quiet": false
+  },
+  {
+   "id": "demo-0015",
+   "kind": "user",
+   "at": 1797082380000,
+   "origin": "nana",
+   "text": "吃了吃了（心虚）",
+   "attachments": [],
+   "rewindable": true
+  },
+  {
+   "id": "demo-0016",
+   "kind": "turn",
+   "at": 1797082420000,
+   "steps": [
+    {
+     "kind": "text",
+     "text": "「心虚」两个字我看见了。"
+    },
+    {
+     "kind": "text",
+     "text": "去拿点东西吃。我等你。"
+    }
+   ],
+   "quiet": false
+  },
+  {
+   "id": "demo-0009",
+   "kind": "user",
+   "at": 1797083400000,
+   "origin": "wake",
+   "text": "〔叫醒 · 21:50〕这段时间是你自己的。可以做些事情：读书、看花园、翻小红书",
+   "attachments": [],
+   "rewindable": true
+  },
+  {
+   "id": "demo-0012",
+   "kind": "turn",
+   "at": 1797083430000,
+   "steps": [
+    {
+     "kind": "tool",
+     "id": "toolu_demo-0010",
+     "name": "mcp__dd__stay_quiet",
+     "input": {},
+     "result": {
+      "text": "好。这一轮写的都不会发给她，想写什么就写。",
+      "isError": false
+     }
+    },
+    {
+     "kind": "text",
+     "text": "她去拿吃的了。不催。"
+    },
+    {
+     "kind": "text",
+     "text": "读我的书。第四章，主角终于开口说话。等她回来讲给她听。"
+    }
+   ],
+   "quiet": true
+  }
+ ],
+ "hasEarlier": false,
+ "cursor": {
+  "boot": "demo",
+  "seq": 1,
+  "head": "demo-0012"
+ }
+}

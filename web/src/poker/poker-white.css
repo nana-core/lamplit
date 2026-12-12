@@ -1,0 +1,211 @@
+:root[data-shell="white"] .wt-app[data-view="poker"] .wt-body { overflow: hidden; }
+:root[data-shell="white"] .poker { --ink: inherit; --muted: inherit; --warn: inherit; --font: inherit; color-scheme: inherit; }
+.poker .card { padding: 0; min-width: auto; }
+.poker .table { width: auto; margin: 0; font-size: inherit; font-variant-numeric: inherit; border-collapse: inherit; }
+.poker .controls { margin: 0; grid-template-columns: none; align-items: normal; }
+.poker .chat, .poker .main { height: auto; position: static; }
+.poker .who { color: inherit; font-weight: inherit; }
+.poker .small { font-size: inherit; }
+:root[data-shell="white"] .poker { max-width: none; height: 100%; min-height: 0; margin: 0; padding: 0; gap: 0; background: none; color: var(--w-t1); font-family: var(--w-sans); }
+:root[data-shell="white"] .poker .bar { flex: none; height: 64px; align-items: center; gap: 12px; padding: 0 32px; }
+:root[data-shell="white"] .poker .bar .back { display: none; }
+:root[data-shell="white"] .poker .bar h1 { font-size: 20px; line-height: 28px; font-weight: 600; letter-spacing: 0; }
+:root[data-shell="white"] .poker .bar .ledger { order: 2; margin-left: 0; font-size: 12px; line-height: 16px; color: var(--w-t3); text-align: left; }
+:root[data-shell="white"] .poker .bar .by { order: 3; margin-left: auto; font-size: 12px; color: var(--w-t3); }
+
+:root[data-shell="white"] .poker .lobby { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 16px 24px; margin: 8px 32px 0; padding: 24px 24px 24px 32px; border-radius: 20px; background: var(--w-card); text-align: left; }
+:root[data-shell="white"] .poker .lobby p { margin: 0; font-size: 16px; line-height: 24px; }
+:root[data-shell="white"] .poker .big, :root[data-shell="white"] .poker .acts > .big { min-height: 40px; padding: 0 24px; border-radius: 12px; background: var(--w-acc); color: #fff; font-size: 14px; font-weight: 500; }
+:root[data-shell="white"][data-night] .poker .big { color: var(--w-page); }
+:root[data-shell="white"] .poker .past { grid-column: 1 / -1; max-width: none; margin: 24px -24px -24px -32px; padding: 48px 0 0; background: var(--w-face); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; position: relative; color: var(--w-t3); font-size: 12px; }
+:root[data-shell="white"] .poker .past::before { content: "打过的"; position: absolute; top: 16px; left: 0; font-size: 16px; line-height: 24px; font-weight: 600; color: var(--w-t1); }
+:root[data-shell="white"] .poker .past li { flex-direction: column; justify-content: flex-start; gap: 4px; padding: 16px 20px 18px; border: 0; border-radius: 20px; background: var(--w-card); }
+:root[data-shell="white"] .poker .past li span:last-child { order: -1; font-size: 16px; line-height: 24px; font-weight: 600; color: var(--w-t1); }
+:root[data-shell="white"] .poker .past li span.lose { color: var(--w-t2); }
+
+:root[data-shell="white"] .poker .play { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 248px; gap: 32px; padding: 8px 32px 24px; }
+:root[data-shell="white"] .poker .main { display: flex; flex-direction: column; gap: 16px; min-width: 0; min-height: 0; }
+:root[data-shell="white"] .poker .table { flex: 1; min-height: 400px; padding: 24px 32px; border-radius: 20px; background: var(--w-card); box-shadow: none; border: 0; gap: 0; justify-content: space-between; }
+:root[data-shell="white"] .poker .table::before, :root[data-shell="white"] .poker .table::after { display: none; }
+:root[data-shell="white"] .poker .seat, :root[data-shell="white"] .poker .seat.nana { flex-direction: row; align-items: center; gap: 16px; padding: 0; }
+:root[data-shell="white"] .poker .seat .who { width: 150px; flex: none; padding: 0; border-radius: 0; background: none; box-shadow: none; gap: 8px; flex-wrap: wrap; align-items: center; }
+:root[data-shell="white"] .poker .seat img { width: 40px; height: 40px; }
+:root[data-shell="white"] .poker .seat .name { font-size: 14px; color: var(--w-t1); }
+:root[data-shell="white"] .poker .seat .stack { font-size: 12px; color: var(--w-t1); font-weight: 500; }
+:root[data-shell="white"] .poker .seat .blind { height: 18px; padding: 0 6px; border-radius: 6px; font-size: 11px; }
+:root[data-shell="white"] .poker .seat .blind.sb { background: var(--w-face); color: var(--w-t2); }
+:root[data-shell="white"] .poker .seat .blind.bb { background: var(--w-t1); color: var(--w-face); }
+:root[data-shell="white"] .poker .seat.turn .name::after { content: ""; display: inline-block; width: 6px; height: 6px; margin-left: 6px; border-radius: 50%; background: var(--w-acc); vertical-align: 2px; }
+:root[data-shell="white"] .poker .seat.won .name { color: var(--w-acc); }
+:root[data-shell="white"] .poker .seat .hole { gap: 8px; align-items: center; }
+:root[data-shell="white"] .poker .seat .best { font-size: 12px; color: var(--w-t3); }
+:root[data-shell="white"] .poker .seat .bet { margin-left: auto; padding: 2px 10px; border-radius: 8px; background: var(--w-face); color: var(--w-t1); font-size: 12px; }
+:root[data-shell="white"] .poker .seat .bet::before { display: none; }
+:root[data-shell="white"] .poker .middle { gap: 12px; }
+:root[data-shell="white"] .poker .board { gap: 8px; }
+:root[data-shell="white"] .poker .pot { font-size: 12px; color: var(--w-t2); }
+:root[data-shell="white"] .poker .pot .street { color: var(--w-t3); }
+:root[data-shell="white"] .poker .card { width: 56px; height: 80px; border-radius: 8px; background: #FFFFFF; color: #1F1B1D; box-shadow: 0 1px 2px rgba(31, 27, 29, .12), 0 0 0 .5px rgba(31, 27, 29, .06); }
+:root[data-shell="white"][data-night] .poker .card { background: #EEF2F5; }
+:root[data-shell="white"] .poker .card.red { color: #B8322F; }
+:root[data-shell="white"] .poker .card b { font-size: 20px; }
+:root[data-shell="white"] .poker .card i { font-size: 22px; }
+:root[data-shell="white"] .poker .card.back { background: #3D2230; box-shadow: 0 1px 2px rgba(31, 27, 29, .12); position: relative; }
+:root[data-shell="white"][data-night] .poker .card.back { background: #2A3B4C; }
+:root[data-shell="white"] .poker .card.back::after { content: ""; position: absolute; inset: 4px; border-radius: 5px; background: repeating-linear-gradient(45deg, rgba(255, 255, 255, .07) 0 1px, transparent 1px 6px), repeating-linear-gradient(-45deg, rgba(255, 255, 255, .07) 0 1px, transparent 1px 6px); }
+:root[data-shell="white"] .poker .card.slot { background: var(--hover); box-shadow: none; }
+.poker .saydots { display: none; }
+:root[data-shell="white"] .poker .saydots { display: flex; align-items: center; gap: 4px; height: 32px; margin-left: 12px; padding: 0 14px; border: 0; border-radius: 16px 16px 16px 4px; background: var(--w-face); cursor: pointer; }
+:root[data-shell="white"] .poker .saydots i { width: 5px; height: 5px; border-radius: 50%; background: var(--w-t3); }
+:root[data-shell="white"] .poker .saydots:hover i { background: var(--w-t1); }
+
+:root[data-shell="white"] .poker .controls { position: relative; flex: none; height: 76px; gap: 8px; justify-content: flex-end; }
+:root[data-shell="white"] .poker .state { padding: 0 0 0 6px; background: none; border-radius: 0; font-size: 12px; line-height: 28px; color: var(--w-t3); }
+:root[data-shell="white"] .poker .state.result { font-size: 14px; color: var(--w-t1); font-weight: 500; }
+:root[data-shell="white"] .poker .state.result.win, :root[data-shell="white"] .poker .state.result.lose { color: var(--w-t1); }
+:root[data-shell="white"] .poker .state.warn { color: var(--w-acc); }
+:root[data-shell="white"] .poker .controls > .state { position: absolute; top: 0; left: 0; right: 220px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+:root[data-shell="white"] .poker .controls > .state + .state { top: -24px; }
+:root[data-shell="white"] .poker .acts { flex-wrap: nowrap; gap: 8px; }
+:root[data-shell="white"] .poker .acts > button { min-height: 40px; padding: 0 20px; border-radius: 12px; background: var(--w-sunk); color: var(--w-t1); font-weight: 400; font-size: 14px; }
+:root[data-shell="white"][data-night] .poker .acts > button { background: var(--w-chip); }
+:root[data-shell="white"] .poker .acts > button:hover:not(:disabled) { background: var(--w-chip); }
+:root[data-shell="white"] .poker .acts .fold { color: var(--w-t1); }
+:root[data-shell="white"] .poker .acts > button.go, :root[data-shell="white"] .poker .raise .go { background: var(--w-acc); color: #fff; font-weight: 500; }
+:root[data-shell="white"][data-night] .poker .acts .go, :root[data-shell="white"][data-night] .poker .raise .go { color: var(--w-page); }
+:root[data-shell="white"] .poker .acts > button.go:hover:not(:disabled) { background: var(--w-acc); }
+:root[data-shell="white"] .poker .acts > button.quiet:hover:not(:disabled) { background: none; color: var(--w-t1); }
+:root[data-shell="white"] .poker .acts > button.quiet { margin-left: auto; background: none; color: var(--w-t3); }
+:root[data-shell="white"] .poker .raise { flex: none; margin-left: auto; gap: 8px; flex-wrap: nowrap; }
+:root[data-shell="white"] .poker .raise .quick { position: absolute; top: 0; right: 0; gap: 4px; }
+:root[data-shell="white"] .poker .quick button { min-height: 28px; padding: 0 10px; border-radius: 8px; background: none; color: var(--w-t3); font-size: 12px; font-weight: 400; }
+:root[data-shell="white"] .poker .quick button:hover { background: var(--hover); color: var(--w-t1); }
+:root[data-shell="white"] .poker .quick button.on { background: var(--w-sunk); color: var(--w-t1); box-shadow: none; }
+:root[data-shell="white"] .poker .raise .to { flex: none; }
+:root[data-shell="white"] .poker .raise .to span { display: none; }
+:root[data-shell="white"] .poker .raise .to input { width: 80px; min-height: 40px; padding: 0; border-radius: 12px; background: var(--w-sunk); text-align: center; font: 500 16px/24px var(--w-sans); color: var(--w-t1); }
+:root[data-shell="white"] .poker .raise .to input:focus { outline: none; box-shadow: none; }
+:root[data-shell="white"] .poker .raise .go { min-height: 40px; min-width: 120px; border-radius: 12px; }
+
+:root[data-shell="white"] .poker .chat { display: flex; flex-direction: column; gap: 12px; min-height: 0; }
+:root[data-shell="white"] .poker .talk { flex: 1; min-height: 0; max-height: none; margin: 0 -4px; padding: 4px 4px 6px; border-radius: 0; background: none; border: 0; gap: 4px; scrollbar-width: none; }
+:root[data-shell="white"] .poker .talk::-webkit-scrollbar { display: none; }
+:root[data-shell="white"] .poker .talk li { display: flex; flex-direction: column; align-items: flex-start; line-height: 22px; }
+:root[data-shell="white"] .poker .talk li.nana { align-items: flex-end; }
+:root[data-shell="white"] .poker .talk li.empty { align-items: center; color: var(--w-t3); font-size: 12px; }
+:root[data-shell="white"] .poker .talk .hand { align-self: stretch; text-align: center; margin: 12px 0 4px; font-size: 12px; line-height: 16px; color: var(--w-t3); opacity: 1; }
+:root[data-shell="white"] .poker .talk li:first-child .hand { margin-top: 0; }
+:root[data-shell="white"] .poker .talk b { display: none; }
+:root[data-shell="white"] .poker .talk .t { max-width: 88%; padding: 6px 12px; border-radius: 16px; background: var(--w-his); color: var(--w-t1); font-size: 14px; line-height: 22px; overflow-wrap: anywhere; position: relative; }
+:root[data-shell="white"] .poker .talk li.nana .t { background: var(--w-her); color: var(--w-on-her); }
+:root[data-shell="white"] .poker .talk li.flash .t { animation: pkw-glow .8s step-end; }
+@keyframes pkw-glow { 0% { box-shadow: 0 0 0 2px var(--w-acc); } 100% { box-shadow: none; } }
+:root[data-shell="white"] .poker .talk li.last .t::after { content: ""; position: absolute; top: 50%; right: -14px; width: 6px; height: 6px; margin-top: -3px; border-radius: 50%; background: var(--w-acc); }
+:root[data-shell="white"] .poker .talk li.nana.last .t::after { right: auto; left: -14px; }
+:root[data-shell="white"] .poker .say { gap: 4px; align-items: center; height: 40px; padding: 4px 4px 4px 16px; border-radius: 12px; background: var(--w-sunk); }
+:root[data-shell="white"] .poker .say input { min-height: 0; height: 32px; padding: 0; background: none; font-size: 14px; color: var(--w-t1); }
+:root[data-shell="white"] .poker .say button { min-height: 32px; padding: 0 12px; border-radius: 8px; background: none; color: var(--w-t2); font-weight: 400; font-size: 14px; }
+:root[data-shell="white"] .poker .say button:hover:not(:disabled) { background: var(--hover); color: var(--w-t1); }
+:root[data-shell="white"] .poker .link { color: var(--w-acc); }
+
+:root[data-shell="white"] .poker .wstate { height: 28px; display: flex; align-items: center; padding: 0 0 0 6px; font-size: 12px; line-height: 16px; color: var(--w-t3); white-space: nowrap; overflow: hidden; }
+:root[data-shell="white"] .poker .wstate .res { font-size: 14px; line-height: 20px; color: var(--w-t1); font-weight: 500; overflow: hidden; text-overflow: ellipsis; }
+:root[data-shell="white"] .poker .wstate .warn { color: var(--w-acc); }
+:root[data-shell="white"] .poker .wstate .state { padding: 0; line-height: 16px; position: static; }
+:root[data-shell="white"] .poker .controls { justify-content: space-between; }
+:root[data-shell="white"] .poker .controls:has(.quick) .wstate { padding-right: 220px; }
+
+.poker .pk-talk-btn, .poker .tsay, .poker .pk-sheet { display: none; }
+@media (max-width: 760px) {
+  :root[data-shell="white"] .wt-app[data-view="poker"] .wt-body { overflow-y: auto; }
+  :root[data-shell="white"] .poker { max-width: none; height: 100%; min-height: 0; }
+  :root[data-shell="white"] .poker:has(> .play) { justify-content: flex-start; padding-bottom: 0; }
+  :root[data-shell="white"] .poker .bar { position: relative; height: auto; min-height: 56px; padding: 10px 56px 6px 56px; flex-wrap: wrap; row-gap: 0; }
+  :root[data-shell="white"] .poker .bar .ledger { flex: 1 1 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  :root[data-shell="white"] .poker .bar .by { margin-left: 8px; }
+  :root[data-shell="white"] .poker .pk-talk-btn { display: grid; place-items: center; position: absolute; top: 8px; right: 8px; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 12px; background: none; color: var(--w-t2); cursor: pointer; }
+  :root[data-shell="white"] .poker .pk-talk-btn:active { background: var(--hover); }
+  :root[data-shell="white"] .poker .pk-talk-btn svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; }
+  :root[data-shell="white"] .poker .lobby { grid-template-columns: minmax(0, 1fr); margin: 8px 16px 0; padding: 20px; }
+  :root[data-shell="white"] .poker .past { grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 16px -20px -20px; }
+  :root[data-shell="white"] .poker .play { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 10px; padding: 4px 12px calc(10px + max(var(--kb, 0px), env(safe-area-inset-bottom))); }
+  :root[data-shell="white"] .poker .play > .main { flex: 1 0 auto; gap: 10px; }
+  :root[data-shell="white"] .poker .play > .chat { flex: none; height: auto; min-height: 0; }
+  :root[data-shell="white"] .poker .tsay { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; margin-top: -4px; }
+  :root[data-shell="white"] .poker .tsay.nana { align-items: flex-end; margin: 0 0 -4px; }
+  :root[data-shell="white"] .poker .tsay-b { max-width: 86%; padding: 6px 12px; border: 0; border-radius: 4px 16px 16px 16px; background: var(--w-face); color: var(--w-t1);
+    font: 14px/20px var(--w-sans); text-align: left; overflow-wrap: anywhere; cursor: pointer; animation: pkw-say .22s cubic-bezier(.2, .8, .2, 1); }
+  :root[data-shell="white"] .poker .tsay.nana .tsay-b { border-radius: 16px 16px 4px 16px; background: var(--w-her); color: var(--w-on-her); }
+  :root[data-shell="white"] .poker .tsay-b > span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  @keyframes pkw-say { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+  :root[data-shell="white"] .poker .controls { height: auto; flex-direction: column; align-items: stretch; gap: 8px; }
+  :root[data-shell="white"] .poker .controls:has(.quick) .wstate { padding-right: 168px; }
+  :root[data-shell="white"] .poker .raise { flex: 1 1 100%; margin-left: 0; }
+  :root[data-shell="white"] .poker .raise .go { min-width: 0; flex: 1; }
+  :root[data-shell="white"] .poker .acts { flex-wrap: wrap; }
+  :root[data-shell="white"] .poker .acts > button { flex: 1; padding: 0 12px; }
+  :root[data-shell="white"] .poker .acts > .big { flex: none; padding: 0 24px; }
+  :root[data-shell="white"] .poker .say input { font-size: 16px; }
+  :root[data-shell="white"] .poker .pk-sheet { display: flex; align-items: flex-end; position: fixed; inset: 0; z-index: 40; background: rgba(31, 27, 29, .18); animation: pkw-fade .2s; }
+  :root[data-shell="white"][data-night] .poker .pk-sheet { background: rgba(0, 0, 0, .45); }
+  :root[data-shell="white"] .poker .pk-sheet-box { display: flex; flex-direction: column; width: 100%; height: 72%; box-sizing: border-box; padding: 0 16px calc(12px + env(safe-area-inset-bottom));
+    border-radius: 20px 20px 0 0; background: var(--w-face); box-shadow: var(--shadow); animation: pkw-up .26s cubic-bezier(.2, .8, .2, 1); }
+  :root[data-shell="white"] .poker .pk-sheet-box > header { flex: none; display: flex; align-items: center; justify-content: space-between; height: 52px; font-size: 15px; color: var(--w-t1); }
+  :root[data-shell="white"] .poker .pk-sheet-box > header button { width: 36px; height: 36px; margin-right: -8px; border: 0; border-radius: 10px; background: none; color: var(--w-t3); font-size: 22px; line-height: 1; cursor: pointer; }
+  :root[data-shell="white"] .poker .pk-sheet-box .talk { flex: 1; min-height: 0; max-height: none; overflow-y: auto; }
+  @keyframes pkw-up { from { transform: translateY(100%); } to { transform: none; } }
+  @keyframes pkw-fade { from { opacity: 0; } to { opacity: 1; } }
+}
+@media (max-width: 760px) and (max-height: 720px) {
+  :root[data-shell="white"] .poker .seat img { width: 32px; height: 32px; }
+  :root[data-shell="white"] .poker .tsay-b { padding: 4px 10px; font-size: 13px; line-height: 18px; }
+  :root[data-shell="white"] .poker .acts > button, :root[data-shell="white"] .poker .raise .to input, :root[data-shell="white"] .poker .raise .go { min-height: 36px; }
+}
+@media (max-width: 760px) and (prefers-reduced-motion: reduce) { :root[data-shell="white"] .poker .tsay-b, :root[data-shell="white"] .poker .pk-sheet, :root[data-shell="white"] .poker .pk-sheet-box { animation: none; } }
+
+:root[data-shell="white"] .poker .play .table { flex: 1 0 auto; min-height: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 0;
+  padding: max(24px, calc((100vh - 712px) / 2)) max(32px, calc((100% - 440px) / 2)); }
+:root[data-shell="white"] .poker .play .table > .middle { padding: 32px 0; }
+:root[data-shell="white"] .poker .play .pot { font-size: 14px; line-height: 20px; }
+:root[data-shell="white"] .poker .play .seat .hole { position: relative; min-height: 80px; }
+:root[data-shell="white"] .poker .play .seat .saydots { position: absolute; left: 0; top: calc(100% + 8px); height: 28px; margin: 0; border-radius: 4px 14px 14px 14px; }
+:root[data-shell="white"] .poker .play .seat.nana .saydots { top: auto; bottom: calc(100% + 8px); border-radius: 14px 14px 14px 4px; }
+:root[data-shell="white"] .poker .play .seat .hole .card:not(.back) { box-shadow: 0 1px 2px rgba(31, 27, 29, .08), 0 4px 12px rgba(31, 27, 29, .06); }
+:root[data-shell="white"] .poker .play .board .card:not(.slot) { box-shadow: 0 0 0 1.5px rgba(31, 27, 29, .22); }
+:root[data-shell="white"][data-night] .poker .play .board .card:not(.slot) { box-shadow: 0 0 0 1.5px rgba(0, 0, 0, .5); }
+:root[data-shell="white"] .poker .play .seat .who { display: grid; grid-template-columns: 40px auto auto; grid-template-rows: 20px 20px; justify-content: start; align-items: center;
+  column-gap: 6px; width: 132px; }
+:root[data-shell="white"] .poker .play .seat .who img { grid-row: 1 / 3; margin-right: 6px; }
+:root[data-shell="white"] .poker .play .seat .who .name { grid-column: 2 / -1; line-height: 20px; }
+:root[data-shell="white"] .poker .play .seat .who .blind, :root[data-shell="white"] .poker .play .seat .who .stack { grid-row: 2; }
+:root[data-shell="white"] .poker .play .seat .best { white-space: nowrap; }
+:root[data-shell="white"] .poker .play .seat .bet { padding: 4px 12px; border-radius: 999px; line-height: 16px; font-weight: 500; font-variant-numeric: tabular-nums; }
+@media (min-width: 761px) {
+  :root[data-shell="white"] .poker { max-width: none; margin: 0; }
+  :root[data-shell="white"] .poker .play { flex: 1; min-height: 0; grid-template-columns: minmax(0, 1fr) clamp(248px, 26%, 360px); gap: 32px; padding: 8px 32px 32px; }
+  :root[data-shell="white"] .poker .play > .main { min-height: 0; overflow-y: auto; scrollbar-width: none; justify-content: flex-start; }
+  :root[data-shell="white"] .poker .play > .chat { height: auto; min-height: 0; }
+}
+@media (max-width: 760px) {
+  :root[data-shell="white"] .poker .play .table { justify-content: flex-start; padding: 16px; gap: 12px; }
+  :root[data-shell="white"] .poker .play .table > .middle { margin-block: auto; padding: 0; }
+  :root[data-shell="white"] .poker .play .seat { gap: 10px; }
+  :root[data-shell="white"] .poker .play .seat .who { width: 120px; }
+  :root[data-shell="white"] .poker .play .seat .who img { margin-right: 2px; }
+  :root[data-shell="white"] .poker .play .seat .hole { gap: 6px; min-height: 68px; }
+  :root[data-shell="white"] .poker .play .seat .saydots { display: none; }
+  :root[data-shell="white"] .poker .play .board { gap: 6px; }
+  :root[data-shell="white"] .poker .play .pot { font-size: 12px; line-height: 16px; }
+  :root[data-shell="white"] .poker .play .card { width: 48px; height: 68px; }
+  :root[data-shell="white"] .poker .play .card b { font-size: 16px; }
+  :root[data-shell="white"] .poker .play .card i { font-size: 20px; }
+}
+@media (max-width: 760px) and (max-height: 720px) {
+  :root[data-shell="white"] .poker .play .table { padding: 12px 14px; gap: 8px; }
+  :root[data-shell="white"] .poker .play .seat .hole { min-height: 57px; }
+  :root[data-shell="white"] .poker .play .card { width: 40px; height: 57px; border-radius: 7px; }
+  :root[data-shell="white"] .poker .play .card b { font-size: 15px; }
+  :root[data-shell="white"] .poker .play .card i { font-size: 16px; }
+  :root[data-shell="white"] .poker .play .seat .who { grid-template-columns: 32px auto auto; width: 112px; }
+  :root[data-shell="white"] .poker .play .middle { gap: 6px; }
+}

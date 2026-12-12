@@ -1,0 +1,35 @@
+.hm { display: flex; flex-direction: column; gap: 8px; margin-bottom: 18px; }
+.hm-head { display: flex; align-items: baseline; gap: 8px; }
+.hm-head small { color: var(--muted, #888); }
+.hm-stop { margin-left: auto; font-size: 12px; padding: 2px 10px; }
+.hm-list { max-height: min(60vh, 520px); overflow-y: auto; display: flex; flex-direction: column; gap: 8px; padding: 8px;
+  border: 1px solid var(--line, rgba(127, 127, 127, .25)); border-radius: 12px; }
+.hm-empty { margin: 8px 0; }
+.hm-msg { max-width: 88%; display: flex; flex-direction: column; gap: 2px; }
+.hm-who { font-size: 11px; color: var(--muted, #888); }
+.hm-body { padding: 7px 11px; border-radius: 12px; line-height: 1.55; overflow-wrap: anywhere; white-space: pre-wrap; }
+.hm-body > :first-child { margin-top: 0; } .hm-body > :last-child { margin-bottom: 0; }
+.hm-mumu .hm-body, .hm-sent .hm-body { white-space: normal; }
+.hm-nana { align-self: flex-end; align-items: flex-end; }
+.hm-nana .hm-body { background: var(--accent-soft, rgba(236, 72, 153, .14)); }
+.hm-mumu .hm-body { background: var(--panel, rgba(127, 127, 127, .1)); }
+.hm-peer .hm-body { background: transparent; border: 1px dashed var(--line, rgba(127, 127, 127, .4)); }
+.hm-sent .hm-body { background: transparent; border: 1px solid var(--line, rgba(127, 127, 127, .4)); }
+.hm-steps { font-size: 12px; color: var(--muted, #888); }
+.hm-steps summary { cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hm-steps div { padding-left: 14px; overflow-wrap: anywhere; }
+.hm-err { color: var(--danger, #c0392b); font-size: 13px; margin: 0; }
+.hm-form { display: flex; gap: 8px; align-items: flex-end; }
+.hm-form textarea { flex: 1; resize: vertical; min-height: 40px; font: inherit; padding: 8px 10px; border-radius: 10px; }
+.hm-form button { padding: 8px 16px; }
+.mumu-jobs-title { font-size: 13px; color: var(--muted, #888); margin: 4px 0 8px; }
+.grp .hm-list { max-height: min(72vh, 680px); }
+.grp-dd .hm-body { background: var(--dd-soft, rgba(99, 102, 241, .13)); }
+.grp-held { font-size: 12px; text-align: center; margin: 4px 0; }
+.hm-group { font-size: 12px; color: var(--muted, #888); text-align: center; }
+.hm-queued { opacity: .6; }
+.hm-atts { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; }
+.hm-img { max-width: 180px; max-height: 180px; border-radius: 10px; display: block; object-fit: cover; }
+.hm-file { font-size: 12px; padding: 4px 9px; border-radius: 9px; border: 1px solid var(--line, rgba(127, 127, 127, .35)); color: var(--muted, #888); }
+.hm-tray { max-width: none; margin: 0; }
+.hm-form .hm-attach { padding: 8px 12px; }

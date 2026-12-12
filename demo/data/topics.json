@@ -1,0 +1,58 @@
+{
+  "days": [
+    {
+      "date": "2026-12-10", "wakeAt": "ms@2026-12-10T08:30:00+08:00", "fileOpenedAt": null,
+      "items": [
+        {"slot": "近", "title": "城市里的夜鹭为什么总站在同一块石头上", "failed": false, "why": "她家楼下的河边有一只，她说过两次",
+         "source": "示例自然笔记", "url": "https://example.org/topics/night-heron", "summary": "夜鹭会记住一段河岸上最好等鱼的位置，一站就是一整晚。观察者说同一只鸟连续三个冬天回到同一块石头。",
+         "direction": "自然", "word": null, "hn": null, "published": "2026-12-09", "fetchedAt": "2026-12-10T03:10:00+08:00", "image": null,
+         "seed": null, "openedAt": "ms@2026-12-10T08:34:00+08:00", "said": {"at": "ms@2026-12-10T08:36:00+08:00", "text": "楼下那只夜鹭，原来是记性好。"}},
+        {"slot": "远", "title": "一本旧航海日志里记着「会唱歌的冰」", "failed": false, "why": "远一点的东西，声音和冷",
+         "source": "示例档案馆", "url": "https://example.org/topics/singing-ice", "summary": "日志里的水手写道，结冰的海湾在夜里发出像管风琴一样的长音。现代的解释是薄冰被风和温差拉扯时的振动。",
+         "direction": "历史", "word": null, "hn": null, "published": null, "fetchedAt": "2026-12-10T03:10:00+08:00", "image": null,
+         "seed": {"date": "2026-12-10", "why": "想哪天讲给她听，冬天的时候"}, "openedAt": "ms@2026-12-10T08:40:00+08:00", "said": null},
+        {"slot": "实事", "title": "小镇图书馆开始借出「声音」：鸟叫、雨声和老人讲的故事", "failed": false, "why": null,
+         "source": "示例新闻", "url": "https://example.org/topics/library-of-sounds", "summary": "（虚构示例）一家小镇图书馆把录下来的声音做成可以借走的卡片，扫一下就能听。最受欢迎的是凌晨四点的雨。",
+         "direction": null, "word": null, "hn": null, "published": "2026-12-09", "fetchedAt": "2026-12-10T03:10:00+08:00", "image": null,
+         "seed": null, "openedAt": null, "said": null}
+      ]
+    },
+    {
+      "date": "2026-12-11", "wakeAt": "ms@2026-12-11T09:05:00+08:00", "fileOpenedAt": "ms@2026-12-11T09:06:00+08:00",
+      "items": [
+        {"slot": "近", "title": "水彩纸为什么要先打湿再画", "failed": false, "why": "她今天拿到新水彩",
+         "source": "示例画材手册", "url": "https://example.org/topics/wet-paper", "summary": "纸吸了水会膨胀，干了又会收缩。先打湿、绷平，等它定形，画的时候才不会起皱。",
+         "direction": "画画", "word": null, "hn": null, "published": null, "fetchedAt": "2026-12-11T03:05:00+08:00", "image": null,
+         "seed": null, "openedAt": "ms@2026-12-11T09:07:00+08:00", "said": {"at": "ms@2026-12-11T10:03:00+08:00", "text": "纸先喝饱水，再画。"}},
+        {"slot": "远", "title": "深海里会发光的鱿鱼怎么藏住自己的影子", "failed": false, "why": null,
+         "source": "示例海洋笔记", "url": "https://example.org/topics/counter-light", "summary": "从下往上看，海面是亮的。有的鱿鱼肚子上会发出和海面一样亮的光，把自己的影子抹掉。",
+         "direction": "海洋", "word": null, "hn": null, "published": null, "fetchedAt": "2026-12-11T03:05:00+08:00", "image": null,
+         "seed": null, "openedAt": null, "said": null},
+        {"slot": "实事", "title": "一座山城把废弃缆车改成了空中温室", "failed": false, "why": null,
+         "source": "示例新闻", "url": "https://example.org/topics/cable-car-greenhouse", "summary": "（虚构示例）十二个车厢里种着香草和番茄，游客坐一圈能闻到不同的味道。冬天车厢里比山下暖和。",
+         "direction": null, "word": null, "hn": null, "published": "2026-12-10", "fetchedAt": "2026-12-11T03:05:00+08:00", "image": null,
+         "seed": null, "openedAt": null, "said": null}
+      ]
+    },
+    {
+      "date": "2026-12-12", "wakeAt": "ms@2026-12-12T08:50:00+08:00", "fileOpenedAt": null,
+      "items": [
+        {"slot": "近", "title": "睡莲为什么晚上会合上", "failed": false, "why": "她这周画的是睡莲",
+         "source": "示例植物笔记", "url": "https://example.org/topics/water-lily", "summary": "花瓣内外两面长得快慢不同，白天外侧长得快，花就打开；晚上反过来，就合上了。它们其实一直在慢慢长大。",
+         "direction": "植物", "word": null, "hn": null, "published": null, "fetchedAt": "2026-12-12T03:00:00+08:00", "image": null,
+         "seed": null, "openedAt": "ms@2026-12-12T08:52:00+08:00", "said": {"at": "ms@2026-12-12T19:02:40+08:00", "text": "睡莲那张最好。画往下化成蓝色，字就写在水里。"}},
+        {"slot": "远", "title": "极夜里的小镇怎么过「看不见太阳的六十天」", "failed": false, "why": null,
+         "source": "示例旅行杂志", "url": "https://example.org/topics/polar-night", "summary": "镇上的人在窗台点灯，中午出门散步，把那点蓝色的天光叫作「太阳的影子」。",
+         "direction": "远方", "word": null, "hn": null, "published": null, "fetchedAt": "2026-12-12T03:00:00+08:00", "image": null,
+         "seed": null, "openedAt": null, "said": null},
+        {"slot": "实事", "title": "五千年前的人给死者倒的是牛奶，不是酒", "failed": false, "why": null,
+         "source": "示例考古简讯", "url": "https://example.org/topics/milk-offering", "summary": "（虚构示例）陶罐内壁的残留物显示，墓里供的是羊奶。研究者推测这和当时的人对「活着」的理解有关。",
+         "direction": null, "word": null, "hn": null, "published": "2026-12-11", "fetchedAt": "2026-12-12T03:00:00+08:00", "image": null,
+         "seed": {"date": "2026-12-12", "why": "为什么是牛奶。想了一会儿。"}, "openedAt": "ms@2026-12-12T08:55:00+08:00", "said": {"at": "ms@2026-12-12T19:02:40+08:00", "text": "实事那张——五千三百年前的人给死者倒牛奶，不是酒。"}}
+      ]
+    }
+  ],
+  "otherSeeds": [
+    {"date": "2026-11-28", "title": "雪花为什么都是六个角", "url": "https://example.org/topics/snowflake", "why": "下雪那天讲", "line": "2026-11-28 雪花为什么都是六个角 — 下雪那天讲"}
+  ]
+}

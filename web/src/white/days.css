@@ -1,0 +1,26 @@
+:root[data-shell="white"] .days-search { position: absolute; top: 14px; right: 32px; z-index: 2; display: flex; align-items: center; gap: 8px; padding: 0; box-shadow: none; flex-direction: row-reverse; }
+:root[data-shell="white"] .days-search-box { width: 280px; height: 36px; border-radius: 12px; background: var(--w-sunk); box-shadow: none; padding: 0 12px; }
+:root[data-shell="white"] .days-search-box input { font-size: 14px; color: var(--w-t1); }
+:root[data-shell="white"] .days-who { gap: 0; padding: 2px; border-radius: 10px; background: var(--w-sunk); }
+:root[data-shell="white"] .days-who-btn { border: 0; padding: 6px 12px; border-radius: 8px; font-size: 12px; line-height: 16px; color: var(--w-t3); background: none; box-shadow: none; }
+:root[data-shell="white"] .days-who-btn.on { background: var(--w-face); color: var(--w-t1); font-weight: 500; }
+:root[data-shell="white"] .days-months { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; row-gap: 24px; padding: 8px 32px 32px; max-width: 760px; }
+:root[data-shell="white"] .days-month { max-width: none; margin: 0; padding: 0; }
+:root[data-shell="white"] .days-month-title { padding: 0 0 0 8px; margin: 0 0 8px; font-size: 16px; line-height: 24px; font-weight: 600; color: var(--w-t1); }
+:root[data-shell="white"] .days-week { max-width: none; padding: 0 0 4px; box-shadow: none; font-size: 12px; line-height: 16px; color: var(--w-t3); }
+:root[data-shell="white"] .days-grid { max-width: none; gap: 2px 0; }
+:root[data-shell="white"] .day-cell { width: 36px; height: 36px; margin: 2px auto; border: 0; border-radius: 50%; background: none; font-size: 14px; color: var(--w-t3); opacity: .55; box-shadow: none; padding: 0; }
+:root[data-shell="white"] .day-cell.talk { background: var(--w-sunk); color: var(--w-t1); opacity: 1; font-weight: 400; }
+:root[data-shell="white"][data-night] .day-cell.talk { background: var(--w-chip); }
+:root[data-shell="white"] .day-cell.quiet { color: var(--w-t2); opacity: 1; }
+:root[data-shell="white"] .day-cell.talk:hover, :root[data-shell="white"] .day-cell.quiet:hover { background: var(--w-chip); }
+:root[data-shell="white"] .day-cell.today { background: var(--w-acc); color: #fff; font-weight: 600; box-shadow: none; }
+:root[data-shell="white"][data-night] .day-cell.today { color: var(--w-page); }
+:root[data-shell="white"] .day-cell::after { display: none; }
+:root[data-shell="white"] .days-count { padding: 0 32px; font-size: 12px; color: var(--w-t3); }
+:root[data-shell="white"] .days-hits { padding: 0 32px 32px; max-width: 760px; }
+:root[data-shell="white"] .days-hit { border-radius: 12px; padding: 10px 12px; background: none; box-shadow: none; }
+:root[data-shell="white"] .days-hit:hover { background: var(--hover); }
+:root[data-shell="white"] .days-hit mark { background: none; color: var(--w-acc); font-weight: 500; }
+:root[data-shell="white"] .days-nav { justify-content: flex-start; gap: 4px; }
+:root[data-shell="white"] .days-nav .days-title { min-width: 0; }

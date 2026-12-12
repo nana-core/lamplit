@@ -1,0 +1,5 @@
+:root[data-shell="white"] .topics-intro { display: none; }
+:root[data-shell="white"] .topics-list { max-width: none; padding: 8px 32px 48px; }
+:root[data-shell="white"] .topic { gap: 6px; align-content: start; padding: 16px 20px 18px; border-radius: 20px; background: var(--w-card); box-shadow: none; }
+:root[data-shell="white"] .topic.seeded { box-shadow: none; }
+:root[data-shell="white"] .topic.failed { background: none; box-shadow: inset 0 0 0 1px var(--w-chip); }

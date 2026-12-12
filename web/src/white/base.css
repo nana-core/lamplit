@@ -1,0 +1,70 @@
+:root[data-shell="white"] {
+  --warn: #9A6A12; --warn-bg: #F8EFDD; --bad: #B0453A; --bad-bg: #F6E3E0; --ok-bg: #E6EFE8; --info: var(--w-t2); --info-bg: var(--w-card);
+  --w-page: #F4F1F0; --w-face: #FFFFFF; --w-sunk: #F4F1F0; --w-his: #F1EDEC; --w-her: #EDC6D5; --w-on-her: #3D2230;
+  --w-t1: #1F1B1D; --w-t2: #5E5659; --w-t3: #857B80; --w-acc: #B0557A; --w-ok: #3F8F6B; --w-chip: #EAE6E5; --w-card: #F6F3F2;
+  --w-sans: "Inter", "Microsoft YaHei UI", "PingFang SC", "Noto Sans SC", sans-serif;
+  --bg: var(--w-face); --side: var(--w-page); --surface: var(--w-face); --surface-2: var(--w-sunk); --user-bg: var(--w-her); --line: var(--w-chip);
+  --ink: var(--w-t1); --ink-2: var(--w-t2); --muted: var(--w-t3);
+  --accent: var(--w-acc); --accent-h: #9C4A6B; --accent-ink: #fff; --focus: var(--w-acc); --info: var(--w-acc);
+  --hover: rgba(127, 110, 118, .08);
+  --shadow: 0 12px 40px rgba(31, 27, 29, .16), 0 0 0 .5px rgba(31, 27, 29, .06);
+  --font: var(--w-sans);
+  --serif: "Noto Serif SC", "Source Han Serif SC", "Source Han Serif CN", "Songti SC", "STSong", serif;
+  color-scheme: light;
+}
+:root[data-shell="white"][data-night] {
+  --warn: #E3BE77; --warn-bg: #3A3226; --bad: #E58A80; --bad-bg: #3B2826; --ok-bg: #22302A; --info-bg: var(--w-card);
+  --w-page: #0B0D11; --w-face: #14181F; --w-sunk: #1F2634; --w-his: #1F2634; --w-her: #B2D5E5; --w-on-her: #1F2634;
+  --w-t1: #E8EDF1; --w-t2: #A3AEBA; --w-t3: #7C8794; --w-acc: #B2D5E5; --w-ok: #7FB8A4; --w-chip: #2A3240; --w-card: #1A2029;
+  --accent-h: #C9E2EE; --accent-ink: #0B0D11; --hover: rgba(178, 213, 229, .07);
+  --shadow: 0 12px 40px rgba(0, 0, 0, .55);
+  color-scheme: dark;
+}
+:root[data-shell="white"] body { background: var(--w-page); color: var(--w-t1); font-family: var(--w-sans); }
+
+.wt-app { position: fixed; inset: 0; display: flex; background: var(--w-page); }
+.wt-side { width: 172px; flex: none; display: flex; flex-direction: column; padding: 16px 12px 12px 16px; overflow: hidden; }
+.wt-me { display: flex; align-items: center; gap: 12px; padding: 0 4px; margin-bottom: 12px; }
+.wt-me b { font-size: 16px; line-height: 24px; font-weight: 600; }
+.wt-av { position: relative; width: 56px; height: 56px; flex: none; }
+.wt-av img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block; }
+.wt-av::after { content: ""; position: absolute; right: 0; bottom: 0; width: 28%; height: 28%; border-radius: 50%; background: var(--w-ok); box-shadow: 0 0 0 2px var(--w-page); }
+.wt-av.off::after { background: var(--w-t3); }
+.wt-av.calling::after { background: var(--w-acc); }
+.wt-model { padding: 0 4px; margin: -4px 0 16px; min-height: 20px; }
+.wt-model .model-pick { flex-wrap: nowrap; white-space: nowrap; max-width: 100%; overflow: hidden; margin: 0; padding: 2px 8px; border-radius: 8px; font-size: 12px; line-height: 16px; color: var(--w-t3); }
+.wt-model .model-pick-effort { color: var(--w-t3); }
+.wt-model .model-pick:hover, .wt-model .model-pick[aria-expanded="true"] { background: var(--hover); color: var(--w-t1); }
+.wt-list { display: flex; flex-direction: column; gap: 2px; flex: 1; min-height: 0; }
+.wt-gap { flex: 1; }
+.wt-row { height: 40px; border: 0; border-radius: 10px; background: none; display: flex; align-items: center; gap: 12px; padding: 0 12px; font: inherit; font-size: 14px; line-height: 20px; color: var(--w-t2); text-decoration: none; cursor: pointer; text-align: left; }
+.wt-row:hover { background: var(--hover); color: var(--w-t1); }
+.wt-row.on { background: var(--w-face); color: var(--w-t1); font-weight: 500; }
+.wt-i { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.wt-row.on .wt-i { color: var(--w-acc); }
+.wt-ndot { width: 6px; height: 6px; border-radius: 50%; background: var(--w-acc); margin-left: auto; margin-right: 4px; }
+.wt-panel { flex: 1; min-width: 0; margin: 8px 8px 8px 0; background: var(--w-face); border-radius: 16px; display: flex; flex-direction: column; overflow: hidden; position: relative; }
+.wt-body { flex: 1; min-height: 0; position: relative; }
+.wt-body > .view { height: 100%; }
+.wt-app[data-view="home"] .wt-body { display: none; }
+.wt-app[data-view="home"] .pk-stage { border-radius: 16px; }
+
+:root[data-shell="white"] .days { background: var(--w-face); }
+:root[data-shell="white"] .days-head { grid-template-columns: auto minmax(0, 1fr) auto; height: 64px; padding: 0 32px; box-shadow: none; gap: 8px; }
+:root[data-shell="white"] .days-title { text-align: left; font-size: 20px; line-height: 28px; font-weight: 600; }
+:root[data-shell="white"] .days-head > .icon-btn { width: 32px; height: 32px; border-radius: 8px; color: var(--w-t2); font-size: 20px; }
+:root[data-shell="white"] .days-head > .icon-btn:hover:not(:disabled) { background: var(--hover); color: var(--w-t1); }
+:root[data-shell="white"] .topics > .days-head > .icon-btn:first-child,
+:root[data-shell="white"] .study > .days-head > .icon-btn:first-child,
+:root[data-shell="white"] .side-page > .days-head > .icon-btn:first-child { display: none; }
+:root[data-shell="white"] .study-tabs { position: absolute; top: 14px; right: 32px; z-index: 2; display: flex; gap: 0; padding: 2px; border-radius: 10px; background: var(--w-sunk); box-shadow: none; }
+:root[data-shell="white"] .study-tabs button { min-width: 88px; padding: 6px 14px; border-radius: 8px; font-size: 12px; line-height: 16px; color: var(--w-t3); }
+:root[data-shell="white"] .study-tabs button.on { background: var(--w-face); color: var(--w-t1); font-weight: 500; box-shadow: none; }
+:root[data-shell="white"][data-night] .study-tabs button.on { background: var(--w-chip); }
+:root[data-shell="white"] .days-scroll { scrollbar-width: thin; scrollbar-color: rgba(127, 110, 118, .25) transparent; }
+:root[data-shell="white"] .empty { color: var(--w-t3); font-size: 14px; }
+
+:root[data-shell="white"] .face { filter: none; }
+:root[data-shell="white"] .notice { border-radius: 12px; font-size: 14px; line-height: 20px; }
+:root[data-shell="white"] .notice-info { background: var(--w-card); box-shadow: none; color: var(--w-t2); }
+:root[data-shell="white"] input:focus-visible, :root[data-shell="white"] textarea:focus-visible { outline: none; }

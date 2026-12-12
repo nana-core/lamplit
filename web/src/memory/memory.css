@@ -1,0 +1,216 @@
+.mem .card{padding:0;box-shadow:none;min-width:auto}
+.mem .link-btn{color:inherit;text-decoration:none;font-size:inherit;text-align:inherit}
+.mem .who{color:inherit;font-weight:inherit}
+
+.mem *{box-sizing:border-box;margin:0}
+.mem{--page:var(--w-page);--face:var(--w-face);--sunk:var(--w-sunk);--his:var(--w-his);--her:var(--w-her);--t1:var(--w-t1);--t2:var(--w-t2);--t3:var(--w-t3);--acc:var(--w-acc);--card:var(--w-card);--chip:var(--w-chip);--sans:var(--w-sans);
+  height:100%;display:flex;flex-direction:column;font:400 16px/28px var(--sans);color:var(--t1);text-autospace:normal}
+.mem button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0;text-align:inherit}
+.mem svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;display:block;flex:none}
+.mem input{font:inherit}
+.mem .head{height:64px;flex:none;display:flex;align-items:center;padding:0 16px 0 32px;gap:12px;position:relative;z-index:3}
+.mem .ptitle{flex:1;min-width:0;display:flex;align-items:baseline;gap:12px}
+.mem .ptitle b{font-size:20px;line-height:28px;font-weight:600}
+.mem .ptitle span{font-size:12px;line-height:16px;color:var(--t3)}
+.mem .ptools{display:flex;align-items:center;gap:8px}
+.mem .ptools .seg{margin:0;min-width:240px}
+.mem .pbody{flex:1;min-height:0;overflow-y:auto;padding:8px 32px 48px;scrollbar-width:thin;scrollbar-color:rgba(127,110,118,.25) transparent}
+.mem .phead{padding-right:32px}
+.mem .seg{box-shadow:none;display:flex;background:var(--sunk);border-radius:10px;padding:2px;margin:0 4px 16px;font-size:12px;line-height:16px}
+.mem .seg button{flex:1;text-align:center;padding:6px 0;border-radius:8px;color:var(--t3)}
+.mem .seg button.on{background:var(--face);color:var(--t1);font-weight:500}
+:root[data-night] .mem .seg button.on{background:var(--chip)}
+.mem .sec{margin-top:48px}
+.mem .sec:first-child{margin-top:8px}
+.mem .sec-h{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
+.mem .sec-h b{font-size:16px;line-height:24px;font-weight:600}
+.mem .sec-h span{font-size:12px;line-height:16px;color:var(--t3)}
+.mem .empty{font-size:14px;line-height:24px;color:var(--t3);padding:32px 0;text-align:center}
+.mem .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.mem .card{background:var(--sunk);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:background .15s}
+.mem .card .in{padding:16px 20px 20px;display:flex;flex-direction:column;flex:1}
+.mem .card .kind{font-size:12px;line-height:16px;color:var(--t3);margin-bottom:8px;display:flex;align-items:center}
+.mem .card h3{font-size:16px;line-height:24px;font-weight:500;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.mem .card .sum{font-size:14px;line-height:22px;color:var(--t2);margin-top:8px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.mem .jm-hd{position:relative;display:flex;align-items:center;gap:8px;margin-left:-4px;margin-right:auto}
+.mem .jm-date{display:inline-flex;align-items:center;justify-content:space-between;gap:4px;min-width:calc(7em + 40px);font-size:20px;line-height:28px;font-weight:600;font-variant-numeric:tabular-nums;text-align:left;color:var(--t1);padding:4px 8px;border-radius:8px}
+.mem .jm-date:hover{background:var(--hover)}
+.mem .jm-date svg.i{width:20px;height:20px;color:var(--t3)}
+.mem .jm-n{font-size:12px;line-height:16px;color:var(--t3)}
+.mem .jm-step{display:flex;gap:2px}
+.mem .jm-step button{width:32px;height:32px;border-radius:8px;font-size:20px;line-height:32px;text-align:center;color:var(--t2)}
+.mem .jm-step button:hover:not(:disabled){background:var(--hover);color:var(--t1)}
+.mem .jm-step button:disabled{opacity:.3;cursor:default}
+.mem .jm-cal{position:absolute;top:calc(100% + 8px);left:0;z-index:6;width:296px;padding:16px;border-radius:20px;background:var(--face);box-shadow:0 12px 40px rgba(31,27,29,.16),0 0 0 .5px rgba(31,27,29,.06)}
+.mem .jm-cal-h{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.mem .jm-cal-h b{font-size:14px;line-height:20px;font-weight:600}
+.mem .jm-cal-h button{width:32px;height:32px;border-radius:8px;color:var(--t2);font-size:18px}
+.mem .jm-cal-h button:hover{background:var(--hover)}
+.mem .jm-cal-g{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center}
+.mem .jm-cal-g span{font-size:12px;line-height:24px;color:var(--t3)}
+.mem .jm-cal-g button{height:36px;border-radius:50%;font-size:14px;color:var(--t3);opacity:.5;text-align:center}
+.mem .jm-cal-g button.has{color:var(--t1);opacity:1}
+.mem .jm-cal-g button.has:hover{background:var(--hover)}
+.mem .jm-cal-g button.on{background:var(--acc);color:#fff}
+:root[data-night] .mem .jm-cal-g button.on{color:var(--page)}
+.mem .jm-seg{display:grid;grid-template-columns:56px 1fr;padding:12px 0;cursor:pointer;border-radius:12px}
+.mem .jm-seg + .jm-seg{margin-top:2px}
+.mem .jm-seg:hover .jm-h b{color:var(--acc)}
+.mem .jm-t{font-size:12px;line-height:24px;color:var(--t3);font-variant-numeric:tabular-nums}
+.mem .jm-h{display:flex;align-items:baseline;gap:12px}
+.mem .jm-h b{flex:1;font-size:16px;line-height:24px;font-weight:500}
+.mem .jm-tier{font-size:12px;line-height:16px;color:var(--t3);flex:none}
+.mem .jm-why{font-size:14px;line-height:22px;color:var(--t2);margin-top:2px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.mem .jm-seg.open .jm-why{-webkit-line-clamp:unset;display:block}
+.mem .jm-more{margin-top:12px;display:none;flex-direction:column;gap:12px;cursor:default}
+.mem .jm-lines{display:flex;flex-direction:column;gap:16px;padding:12px 16px;border-radius:12px;background:var(--card);max-height:320px;overflow-y:auto}
+:root[data-night] .mem .jm-lines{background:var(--sunk)}
+.mem .jm-l{display:grid;grid-template-columns:40px 1fr 40px;gap:8px;font-size:14px;line-height:22px;color:var(--t1)}
+.mem .jm-l .w{font-size:12px;line-height:22px;color:var(--t3)}
+.mem .jm-l.her .w{color:var(--acc)}
+.mem .jm-l .x{white-space:pre-wrap;word-break:break-word}
+.mem .jm-l .pp{display:block}
+.mem .jm-l .pp + .pp{margin-top:4px}
+.mem .jm-l.her + .jm-l.her,.mem .jm-l:not(.her) + .jm-l:not(.her){margin-top:-8px}
+.mem .jm-l .t{font-size:12px;line-height:22px;color:var(--t3);text-align:right}
+.mem .jm-kv{display:grid;grid-template-columns:96px 1fr;gap:8px;font-size:14px;line-height:22px}
+.mem .jm-kv span{font-size:12px;line-height:22px;color:var(--t3)}
+.mem .jm-kv .dim{color:var(--t3)}
+.mem .jm-cues{display:flex;flex-wrap:wrap;gap:6px}
+.mem .jm-cues i{font-style:normal;font-size:12px;line-height:20px;padding:2px 10px;border-radius:8px;background:var(--card);color:var(--t2)}
+:root[data-night] .mem .jm-cues i{background:var(--sunk)}
+.mem .jm-pt{padding-left:14px;box-shadow:inset 2px 0 0 var(--her)}
+.mem .jm-pt b{display:block;font-size:12px;line-height:18px;font-weight:400;color:var(--t3)}
+.mem .jm-pt p{font-family:var(--serif);font-size:15px;line-height:26px;color:var(--t1)}
+.mem .jm-diary{padding:24px 32px 16px;border-radius:20px;background:var(--card);max-width:680px}
+:root[data-night] .mem .jm-diary{background:var(--sunk)}
+.mem .jm-diary + .jm-diary{margin-top:16px}
+.mem .jm-dh{font-size:12px;line-height:16px;color:var(--t3);margin-bottom:12px}
+.mem .jm-dt{font-family:var(--serif);font-size:16px;line-height:30px;color:var(--t1);max-height:240px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 70%,transparent)}
+.mem .jm-diary.open .jm-dt{max-height:none;-webkit-mask-image:none}
+.mem .jm-dt p + p{margin-top:12px}
+.mem .jm-unfold{margin-top:8px;font-size:12px;line-height:16px;color:var(--t2);padding:4px 8px;margin-left:-8px;border-radius:8px}
+.mem .jm-unfold:hover{background:var(--hover)}
+.mem .jm-w{cursor:default;min-height:0}
+.mem .jm-mk{display:grid;grid-template-columns:56px 1fr;padding:10px 0}
+.mem .jm-mw{font-size:12px;line-height:26px;color:var(--acc)}
+.mem .jm-mk p{font-family:var(--serif);font-size:16px;line-height:26px;color:var(--t1)}
+.mem .jm-mk small{font-size:12px;line-height:16px;color:var(--t3)}
+.mem .jy-card{background:var(--card);border-radius:20px;padding:20px 24px 24px}
+:root[data-night] .mem .jy-card{background:var(--sunk)}
+.mem .jy-card h3{font-size:16px;line-height:24px;font-weight:500;margin-top:8px}
+.mem .jy-top{display:flex;align-items:center;gap:16px;margin-bottom:24px;font-size:12px;line-height:16px;color:var(--t3)}
+.mem .jy-top .seg{margin:0;flex:none}
+.mem .jy-top .seg button{flex:none;padding:6px 14px;white-space:nowrap}
+.mem .jy-day + .jy-day{margin-top:32px}
+.mem .jy-day h4{font-size:12px;line-height:16px;font-weight:500;color:var(--t3);margin:0 0 8px 24px}
+.mem .jy-day .jy-card + .jy-card{margin-top:12px}
+.mem .jy-her{display:flex;gap:12px;font-size:16px;line-height:26px;color:var(--t1)}
+.mem .jy-her span:first-child{flex:1}
+.mem .jy-her .t{font-size:12px;line-height:26px;color:var(--t3);font-variant-numeric:tabular-nums}
+.mem .jy-ptr{margin-top:12px;background:var(--face);border-radius:12px;padding:12px 16px;font-size:14px;line-height:22px;color:var(--t2);white-space:pre-wrap}
+.mem .jy-ptr .k{font-size:12px;line-height:16px;color:var(--t1);font-weight:500;margin-bottom:4px;white-space:normal}
+.mem .jy-no{margin-top:8px;font-size:12px;line-height:16px;color:var(--t3)}
+.mem .jy-why{margin-top:8px;font-size:14px;line-height:22px;color:var(--t2)}
+.mem .jy-cd{margin-top:12px;font-size:12px;line-height:16px;color:var(--t3)}
+.mem .jy-cd summary{cursor:pointer;list-style:none;display:inline-block;padding:4px 8px;margin-left:-8px;border-radius:8px}
+.mem .jy-cd summary::-webkit-details-marker{display:none}
+.mem .jy-cd summary::after{content:" ›"}
+.mem .jy-cd[open] summary::after{content:" ‹"}
+.mem .jy-cd summary:hover{background:var(--hover);color:var(--t1)}
+.mem .jy-cd .c{padding:8px 0 0}
+.mem .jy-cd .c b{font-size:14px;line-height:22px;font-weight:400;color:var(--t1);margin-right:8px}
+.mem .jy-cd .c p{font-size:12px;line-height:18px;color:var(--t3)}
+.mem .jy-cd .full{margin-top:8px;font-size:14px;line-height:22px;color:var(--t2);white-space:pre-wrap}
+.mem .jy-cd .full mark{background:none;color:var(--t1);box-shadow:inset 0 -7px 0 var(--her)}
+.mem .jy-fb{display:flex;align-items:center;gap:4px;margin-top:16px}
+.mem .jy-fb button{height:32px;padding:0 14px;border-radius:8px;background:var(--face);font-size:14px;line-height:20px;color:var(--t2)}
+.mem .jy-fb button:hover{color:var(--t1)}
+.mem .jy-fb button.on{background:var(--t1);color:var(--face)}
+.mem .jy-fb input{flex:1;min-width:0;height:32px;margin-left:8px;border:0;border-radius:8px;background:var(--face);padding:0 14px;font:400 14px/20px var(--sans);color:var(--t1);outline:none}
+.mem .jy-fb input::placeholder{color:var(--t3)}
+.mem .jm-seg.open .jm-more{display:flex}
+.mem .jt-sec{margin-top:0}
+.mem .jt-sec + .jt-sec{margin-top:24px}
+.mem .jt-sec .sec-h{margin-bottom:4px}
+.mem .jt-sec .sec-h b{font-size:14px;line-height:20px;color:var(--t2)}
+.mem .jm-sh{align-items:baseline;flex-wrap:wrap;row-gap:8px}
+.mem .jm-tf{display:flex;gap:4px}
+.mem .jm-tf button{height:28px;padding:0 10px;border-radius:8px;font-size:12px;line-height:16px;color:var(--t2);background:var(--card);font-variant-numeric:tabular-nums}
+:root[data-night] .mem .jm-tf button{background:var(--sunk)}
+.mem .jm-tf button:hover:not(:disabled){color:var(--t1)}
+.mem .jm-tf button.on,.mem .jm-tf button.on:hover{background:var(--t1);color:var(--face)!important}
+.mem .jm-tf button:disabled{opacity:.4;cursor:default}
+.mem .jt-top{margin-bottom:24px}
+.mem .jm-lg{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:12px;line-height:16px;color:var(--t3)}
+.mem .jm-lg .rd:not(:first-child){margin-left:8px}
+.mem .rd{display:inline-block;width:8px;height:8px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--t3);flex:none;vertical-align:1px}
+.mem .rd.on{box-shadow:none;background:var(--acc)}
+.mem .jm-h .rd{align-self:center;margin-right:-4px}
+.mem .kind .rd{margin-right:6px}
+.mem .jm-mko{cursor:pointer;border-radius:12px}
+.mem .jm-mko:hover p{color:var(--acc)}
+.mem .jm-mko .jm-mt{display:none;margin-top:12px;cursor:default;max-height:none}
+.mem .jm-mko.open .jm-mt{display:flex}
+.mem .jm-mko.open:hover p{color:var(--t1)}
+.mem .jm-mt .jm-l{grid-template-columns:44px 1fr 40px}
+.mem .jm-mt .jm-l.hit .x{color:var(--t1)}
+.mem .jm-mt .jm-l:not(.hit) .x{color:var(--t2)}
+.mem .jm-mt .jm-l .w em{font-style:normal;display:block;font-size:11px;line-height:14px;color:var(--t3)}
+.mem .jm-mt mark{background:none;color:inherit}
+.mem .hl-ink .jm-mt mark{color:var(--acc);font-weight:500}
+
+.wt-solo { position: fixed; inset: 0; background: var(--w-face); }
+.mem .phead:has(.jm-hd) .ptitle { flex: none; }
+.mem .ptools:has(.jm-hd) { flex: 1; }
+.mem .jm-hd { margin-left: 8px; }
+.mem .pbody { position: relative; }
+.mem .jm-search { display: flex; align-items: center; gap: 8px; height: 32px; padding: 0 6px; border-radius: 8px; color: var(--t2); }
+.mem button.jm-search:hover { background: var(--hover); color: var(--t1); }
+.mem .jm-search.on { width: 280px; padding: 0 6px 0 12px; border-radius: 16px; background: var(--sunk); color: var(--t3); }
+.mem .jm-search svg.i { width: 18px; height: 18px; }
+.mem .jm-search input { flex: 1; min-width: 0; border: 0; outline: none; background: none; font-size: 14px; line-height: 20px; color: var(--t1); }
+.mem .jm-search input::placeholder { color: var(--t3); }
+.mem .jm-x { width: 24px; height: 24px; border-radius: 50%; font-size: 16px; line-height: 24px; text-align: center; color: var(--t3); }
+.mem .jm-x:hover { background: var(--hover); color: var(--t1); }
+.mem .ptools > .seg { min-width: 240px; }
+.mem .jm-found h4 { margin: 24px 0 4px; font-size: 14px; line-height: 20px; font-weight: 600; color: var(--t2); }
+.mem .jm-found h4:first-of-type { margin-top: 8px; }
+.mem .jm-fn { font-size: 12px; line-height: 16px; color: var(--t3); }
+.mem .jm-hit { width: 100%; text-align: left; }
+.mem .jm-hit .jm-why { -webkit-line-clamp: 2; }
+.mem .jm-hit em { font-style: normal; color: var(--t3); margin-right: 8px; }
+.mem mark { background: none; color: var(--acc); font-weight: 500; }
+.mem button.card { text-align: left; cursor: pointer; }
+.mem button.card:hover { background: var(--hover); }
+.mem .jm-said { margin-top: 12px; font-size: 13px; line-height: 20px; color: var(--t2); white-space: pre-wrap; }
+.mem .jm-said span { display: block; font-size: 12px; line-height: 16px; color: var(--t3); margin-bottom: 4px; }
+.mem .jm-wm { margin-top: auto; padding-top: 12px; display: flex; flex-direction: column; gap: 2px; font-size: 12px; line-height: 18px; color: var(--acc); }
+.mem .jm-nt { font-size: 12px; line-height: 16px; color: var(--t3); }
+.mem .jm-l .dim { color: var(--t3); }
+.mem .jy-top .seg { margin: 0; }
+.mem .jy-sim, .mem .jy-copy { margin-top: 12px; font-size: 12px; line-height: 18px; color: var(--t3); }
+.mem .jy-sim blockquote { margin-top: 6px; padding: 8px 12px; border-radius: 12px; background: var(--face); font-size: 14px; line-height: 22px; color: var(--t2); white-space: pre-wrap; }
+.mem .jy-copy span { color: var(--t2); margin-right: 8px; }
+.mem .jy-given { gap: 12px; font-size: 14px; line-height: 20px; color: var(--t2); }
+.mem .jy-given b { font-weight: 500; color: var(--t1); padding: 6px 14px; border-radius: 8px; background: var(--face); }
+.mem .jy-redo { margin-left: auto; font-size: 12px; line-height: 16px; color: var(--t3); padding: 4px 8px; border-radius: 8px; }
+.mem .jy-redo:hover { background: var(--hover); color: var(--t1); }
+.mem .jy-was { font-size: 12px; color: var(--t3); margin-right: 8px; }
+.mem .jy-err { font-size: 12px; color: var(--acc); margin-left: 8px; }
+.mem .jy-fb button:disabled { opacity: .5; cursor: default; }
+
+@media (max-width: 760px) {
+  .mem .phead { height: auto; flex-wrap: wrap; align-items: center; row-gap: 8px; padding: calc(10px + env(safe-area-inset-top)) 12px 8px 56px; }
+  .mem .ptools { display: contents; }
+  .mem .ptitle { flex: 1; order: 0; min-height: 36px; align-items: center; }
+  .mem .jm-search { order: 1; }
+  .mem .jm-search.on { width: auto; flex: 1 1 160px; }
+  .mem .jm-search input { font-size: 16px; }
+  .mem .ptools > .seg, .mem .phead .seg { order: 2; flex: 1 1 100%; min-width: 0; margin: 0 0 0 -44px; }
+  .mem .jm-hd { order: 3; flex: 1 1 100%; margin: 0 0 0 -48px; }
+  .mem .jm-date { font-size: 17px; }
+  .mem .pbody { padding: 8px 16px 32px; }
+  .mem .cards { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .mem .sec { margin-top: 32px; }
+}

@@ -1,0 +1,13 @@
+@layer base {
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body { margin: 0; background: radial-gradient(ellipse at 50% 30%, #2a4a3e, #12241d 70%); -webkit-font-smoothing: antialiased; }
+:root[data-shell="pink"] { color-scheme: light; --page: #efd2dc; --page-2: #f6e1e8; }
+:root[data-shell="pink"][data-night] { color-scheme: dark; --page: #2a1e26; --page-2: #33242e; }
+:root[data-shell="pink"] body { background: radial-gradient(1200px 700px at 15% 10%, var(--page-2), transparent 60%), radial-gradient(900px 600px at 90% 90%, var(--page-2), transparent 60%), var(--page); background-attachment: fixed; }
+:root[data-shell="pink"] #root { padding: 16px; }
+@media (max-width: 560px) {
+  :root[data-shell="pink"] #root { padding: 0; }
+}
+}

@@ -1,0 +1,88 @@
+:root[data-shell="white"]:has(.wt-app.narrow), :root[data-shell="white"]:has(.wt-app.narrow) body { height: 100%; overflow: hidden; overscroll-behavior: none; }
+.wt-app.narrow { display: block; height: 100dvh; inset: 0 0 auto 0; background: var(--w-face); }
+
+.wt-app.narrow .wt-side { position: fixed; z-index: 60; top: 0; bottom: 0; left: 0; width: min(264px, 80vw); padding: calc(20px + env(safe-area-inset-top)) 12px calc(12px + env(safe-area-inset-bottom)) 16px;
+  background: var(--w-page); box-shadow: var(--shadow); transform: translateX(-104%); visibility: hidden; overflow-y: auto;
+  transition: transform .24s cubic-bezier(.4, 0, .2, 1), visibility 0s linear .24s; }
+.wt-app.narrow.drawer .wt-side { transform: none; visibility: visible; transition: transform .24s cubic-bezier(.2, .8, .2, 1), visibility 0s; }
+.wt-scrim { display: none; }
+.wt-app.narrow .wt-scrim { display: block; position: fixed; inset: 0; z-index: 59; background: rgba(31, 27, 29, .18); opacity: 0; pointer-events: none; transition: opacity .2s; }
+:root[data-night] .wt-app.narrow .wt-scrim { background: rgba(0, 0, 0, .45); }
+.wt-app.narrow.drawer .wt-scrim { opacity: 1; pointer-events: auto; }
+.wt-app.narrow .wt-row { height: 44px; font-size: 15px; }
+.wt-app.narrow .wt-row.on { background: var(--w-face); }
+:root[data-night] .wt-app.narrow .wt-row.on { background: var(--w-sunk); }
+@media (prefers-reduced-motion: reduce) { .wt-app.narrow .wt-side, .wt-app.narrow.drawer .wt-side, .wt-app.narrow .wt-scrim { transition: none; } }
+
+.wt-app.narrow .wt-panel { position: absolute; inset: 0; margin: 0; border-radius: 0; padding-top: env(safe-area-inset-top); }
+.wt-menu { position: relative; flex: none; }
+.wt-menu .wt-ndot { position: absolute; top: 6px; right: 6px; margin: 0; box-shadow: 0 0 0 2px var(--w-face); }
+.wt-menu.float { position: absolute; z-index: 25; top: calc(10px + env(safe-area-inset-top)); left: 8px; }
+.wt-app.narrow .wt-head { height: 56px; padding: 0 8px; gap: 2px; }
+.wt-app.narrow .wt-who { gap: 8px; padding-left: 2px; }
+.wt-app.narrow .wt-who-st { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.wt-app.narrow .wt-stbtn { padding: 0 8px; }
+.wt-app.narrow .wt-stp { top: 52px; right: 8px; width: min(320px, calc(100vw - 16px)); box-sizing: border-box; }
+
+:root[data-shell="white"] .wt-app.narrow .chat-inner { padding: 4px 12px 16px; }
+:root[data-shell="white"] .wt-app.narrow .call > .call-run { margin: 8px -8px 0; padding: 12px 8px; }
+:root[data-shell="white"] .wt-app.narrow .msg-list { gap: 16px; }
+:root[data-shell="white"] .wt-app.narrow .msg-dd { grid-template-columns: 36px minmax(0, 1fr); }
+:root[data-shell="white"] .wt-app.narrow .msg-user:not(.editing) { grid-template-columns: minmax(0, 1fr) 36px; }
+:root[data-shell="white"] .wt-app.narrow .msg > .face-btn { width: 36px; height: 36px; }
+:root[data-shell="white"] .wt-app.narrow .msg-dd:has(> .turn-body > .proc:first-child) > .face-btn { margin-top: 24px; }
+:root[data-shell="white"] .wt-app.narrow .msg-dd .msg-body .md > * { max-width: 88%; padding: 8px 14px; border-radius: 18px; }
+:root[data-shell="white"] .wt-app.narrow .msg-dd .msg-body .md > pre.md-code { max-width: 100%; }
+:root[data-shell="white"] .wt-app.narrow .msg-dd .msg-body .md > ul, :root[data-shell="white"] .wt-app.narrow .msg-dd .msg-body .md > ol { padding-left: 34px; }
+:root[data-shell="white"] .wt-app.narrow .msg-user .msg-body { max-width: 88%; padding: 8px 14px; border-radius: 18px; }
+:root[data-shell="white"] .wt-app.narrow .msg-added, :root[data-shell="white"] .wt-app.narrow .msg-marks { max-width: 88%; }
+:root[data-shell="white"] .wt-app.narrow .msg-image { max-width: 100%; }
+:root[data-shell="white"] .wt-app.narrow .msg-user.editing { width: 100%; box-sizing: border-box; }
+:root[data-shell="white"] .wt-app.narrow .proc-steps, :root[data-shell="white"] .wt-app.narrow .quiet-body { max-width: 100%; }
+:root[data-shell="white"] .wt-app.narrow .wake-divider { padding-left: 44px; }
+:root[data-shell="white"] .wt-app.narrow .call > .call-what { margin-left: 36px; }
+:root[data-shell="white"] .wt-app.narrow .call > .quiet-body { margin-left: 50px; }
+:root[data-shell="white"] .wt-app.narrow .call > .call-note, :root[data-shell="white"] .wt-app.narrow .call > .msg-marks { margin-left: 0; padding-left: 44px; }
+:root[data-shell="white"] .wt-app.narrow .to-latest { bottom: calc(84px + max(var(--kb, 0px), env(safe-area-inset-bottom))); }
+@media (hover: none) { :root[data-shell="white"] .wt-app.narrow .msg-user .msg-acts { opacity: 1; } }
+:root[data-shell="white"] .wt-app.narrow .composer { padding: 0 12px calc(10px + max(var(--kb, 0px), env(safe-area-inset-bottom))); }
+:root[data-shell="white"] .wt-app.narrow .composer textarea, :root[data-shell="white"] .wt-app.narrow .edit-text { font-size: 16px; }
+:root[data-shell="white"] .wt-app.narrow .composer-row { min-height: 44px; padding: 6px; }
+
+:root[data-shell="white"] .wt-app.narrow .days-head { height: 56px; padding: 0 12px 0 56px; }
+:root[data-shell="white"] .wt-app.narrow[data-view="days"] .days-head, :root[data-shell="white"] .wt-app.narrow[data-view="box"] .days-head { padding-left: 8px; }
+:root[data-shell="white"] .wt-app.narrow .study-tabs { top: calc(10px + env(safe-area-inset-top)); right: 12px; }
+:root[data-shell="white"] .wt-app.narrow .study-tabs button { min-width: 0; padding: 6px 12px; }
+:root[data-shell="white"] .wt-app.narrow .topics-list { padding: 4px 16px 32px; }
+:root[data-shell="white"] .wt-app.narrow .wstudy { --cv: 156px; }
+:root[data-shell="white"] .wt-app.narrow .wstudy .days-scroll { padding: 0 16px 24px; }
+:root[data-shell="white"] .wt-app.narrow .wshelf { margin-top: 24px; }
+:root[data-shell="white"] .wt-app.narrow .shelf-grid { gap: 16px; padding: 4px 16px 12px; margin: 0 -16px; }
+@media (hover: none) { :root[data-shell="white"] .wt-app.narrow .shelf-more { opacity: 1; } }
+.wt-app.narrow .wsheet { padding: 16px; align-items: end; }
+.wt-app.narrow .wletter { padding: 24px 20px 20px; max-height: 85%; }
+:root[data-shell="white"] .wt-app.narrow .days-search { position: static; flex-direction: row; padding: 0 16px 8px; }
+:root[data-shell="white"] .wt-app.narrow .days-search-box { flex: 1; width: auto; min-width: 0; }
+:root[data-shell="white"] .wt-app.narrow .days-search-box input { font-size: 16px; }
+:root[data-shell="white"] .wt-app.narrow .days-months { grid-template-columns: minmax(0, 1fr); padding: 8px 16px 24px; }
+:root[data-shell="white"] .wt-app.narrow .day-cell { width: 40px; height: 40px; font-size: 15px; }
+:root[data-shell="white"] .wt-app.narrow .days-count { padding: 0 16px; }
+:root[data-shell="white"] .wt-app.narrow .days-hits { padding: 0 8px 24px; }
+:root[data-shell="white"] .wt-app.narrow .side-page-body { height: calc(100% - 56px); }
+:root[data-shell="white"] .wt-app.narrow .hm-head { padding: 0 16px 8px; }
+:root[data-shell="white"] .wt-app.narrow .hm-list { padding: 8px 12px 16px; }
+:root[data-shell="white"] .wt-app.narrow .hm-body { max-width: 88%; }
+:root[data-shell="white"] .wt-app.narrow .hm-err { padding: 0 16px; }
+:root[data-shell="white"] .wt-app.narrow .hm-tray { padding: 0 16px; }
+:root[data-shell="white"] .wt-app.narrow .hm-form { margin: 0 12px calc(10px + max(var(--kb, 0px), env(safe-area-inset-bottom))); }
+:root[data-shell="white"] .wt-app.narrow .hm-form textarea { font-size: 16px; }
+:root[data-shell="white"] .wt-app.narrow .side-page-body > .mumu { margin: 4px 16px 24px; }
+:root[data-shell="white"] .wt-app.narrow .box-list { padding: 4px 16px 24px; }
+:root[data-shell="white"] .wt-app.narrow .box-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+:root[data-shell="white"] .wt-app.narrow .box-card { padding: 16px 18px; }
+:root[data-shell="white"] .wt-app.narrow .box-lock { margin-bottom: 16px; }
+:root[data-shell="white"] .wt-app.narrow .box-read { padding: 4px 16px 32px; }
+.wt-app.narrow .wh-row { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+.wt-app.narrow .wh-card { height: auto; min-height: 60px; padding: 12px 16px; flex-direction: row; align-items: center; justify-content: flex-start; gap: 14px; }
+.wt-app.narrow .wh-pop { width: min(340px, calc(100vw - 32px)); }
+:root[data-shell="white"] .wt-app.narrow .ghost { grid-template-columns: 36px minmax(0, 1fr); }
