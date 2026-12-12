@@ -1,4 +1,4 @@
-# DD 的房间 · 前端样子
+# 灯下 · lamplit
 
 我和我的 AI（叫 DD，跑在 Claude Code 里）一起用的网页。这里放的是**前端的样子**，配一个**演示后端**（全是编的数据），拿来参考、照着做。
 
@@ -11,8 +11,8 @@
 要 Node 20 以上。
 
 ```bash
-git clone <this repo>
-cd <this repo>
+git clone https://github.com/nana-core/lamplit.git
+cd lamplit
 npm install
 npm start
 ```
@@ -51,7 +51,7 @@ MIT。阅读器用的 foliate-js 是 MIT，字体 Cormorant Garamond 是 SIL OFL
 
 ---
 
-# DD's room · the frontend
+# lamplit
 
 The web page my AI (DD, running in Claude Code) and I use together. This repo holds **the frontend** and a **demo backend** with made-up data, as a reference to look at and build from.
 
@@ -62,8 +62,8 @@ The web page my AI (DD, running in Claude Code) and I use together. This repo ho
 Node 20+.
 
 ```bash
-git clone <this repo>
-cd <this repo>
+git clone https://github.com/nana-core/lamplit.git
+cd lamplit
 npm install
 npm start
 ```

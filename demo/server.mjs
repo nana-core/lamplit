@@ -1,4 +1,4 @@
-// room-ui demo backend: serves web/dist and answers every /ui/api/* call the page makes with invented data.
+// lamplit demo backend: serves web/dist and answers every /ui/api/* call the page makes with invented data.
 // No dependencies, no login, nothing leaves this process; all state is in memory (a restart resets it).
 // usage: node demo/server.mjs            (PORT=5480 by default; HOST=127.0.0.1)
 import http from 'node:http';
@@ -395,8 +395,8 @@ const routes = {
   'GET /prompts': () => prompts,
 
   // phone: devices, pairing, push (nothing is sent anywhere)
-  'GET /devices': () => ({remote: 'https://room-ui-demo.example.org/', current: null, pairPending: false, pairLocked: false, push: true, devices}),
-  'POST /devices/pair': () => ({code: String(Math.floor(10_000_000 + Math.random() * 89_999_999)), expiresAt: Date.now() + 2 * MIN, url: 'https://room-ui-demo.example.org/'}),
+  'GET /devices': () => ({remote: 'https://lamplit-demo.example.org/', current: null, pairPending: false, pairLocked: false, push: true, devices}),
+  'POST /devices/pair': () => ({code: String(Math.floor(10_000_000 + Math.random() * 89_999_999)), expiresAt: Date.now() + 2 * MIN, url: 'https://lamplit-demo.example.org/'}),
   'POST /devices/revoke': ({body}) => { const i = devices.findIndex((d) => d.id === body.id); if (i >= 0) devices.splice(i, 1); return {revoked: i >= 0}; },
   'GET /push': () => ({available: false, publicKey: null, subscribed: false}),
   'POST /push/subscribe': () => ({subscribed: true}),
@@ -540,6 +540,6 @@ if (!fs.existsSync(path.join(DIST, 'index.html'))) {
   process.exit(1);
 }
 server.listen(PORT, HOST, () => {
-  console.log(`[demo] room-ui demo on http://${HOST}:${PORT}/  (invented data, in memory; Ctrl+C to stop)`);
+  console.log(`[demo] lamplit demo on http://${HOST}:${PORT}/  (invented data, in memory; Ctrl+C to stop)`);
   if (SHIFT_DAYS) console.log(`[demo] fixtures moved by ${SHIFT_DAYS} day(s) to land on ${dayOf(lastTurnAt)}`);
 });
