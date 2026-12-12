@@ -17,7 +17,7 @@ npm install
 npm start
 ```
 
-打开 <http://127.0.0.1:5480>。所有页都能点，数据是编的，发消息它会回几句固定的话。左下角「夜里」换夜间。
+打开 <http://127.0.0.1:5480>。它本来是个**桌面应用**（一个 950 × 760 的窗口），所以浏览器里也按这个原大小显示；手机或小屏上会铺满。所有页都能点，数据是编的，发消息它会回几句固定的话。左下角「夜里」换夜间。
 
 | 主页 | 窗外 | 书房 |
 |---|---|---|
@@ -68,7 +68,7 @@ npm install
 npm start
 ```
 
-Open <http://127.0.0.1:5480>. Every page works with invented data; sending a message gets a few canned replies. 「夜里」 at the bottom left switches to night.
+Open <http://127.0.0.1:5480>. It's really a **desktop app** (a 950 × 760 window), so the browser shows it at that size; on a phone or small screen it fills the screen. Every page works with invented data; sending a message gets a few canned replies. 「夜里」 at the bottom left switches to night.
 
 ## Pages, and why
 

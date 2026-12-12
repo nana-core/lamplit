@@ -432,7 +432,25 @@ function readBody(req, limit = 60 * 1024 * 1024) {
   });
 }
 
+// The page is a desktop app's window (950 × 760, its 「原大小」). Opened straight in a browser tab, it is shown at that size in a
+// frame; inside the frame (Sec-Fetch-Dest: iframe) the page itself is served. On a narrow screen the frame fills the screen.
+const FRAME = (src) => `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DD</title><style>
+html,body{margin:0;height:100%;background:#ECE8EC}
+body{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font:13px/1.4 system-ui,sans-serif;color:#9A939A}
+iframe{width:950px;height:760px;border:0;border-radius:12px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.06),0 24px 60px rgba(60,40,60,.18)}
+@media (max-width:990px),(max-height:820px){body{display:block}iframe{width:100vw;height:100vh;border-radius:0;box-shadow:none}p{display:none}}
+</style></head><body><iframe src="${src}" title="DD"></iframe><p>950 × 760 · 桌面窗口的原大小 · 演示数据</p></body></html>`;
+
 function serveStatic(req, res, pathname) {
+  if (pathname === '/sw.js') {   // no offline cache in the demo (it would also keep the frame page): a worker that removes itself
+    res.writeHead(200, {'content-type': 'text/javascript; charset=utf-8', 'cache-control': 'no-cache'});
+    return res.end("self.addEventListener('install', () => self.skipWaiting()); self.addEventListener('activate', () => self.registration.unregister());");
+  }
+  if (req.headers['sec-fetch-dest'] === 'document' && (PAGES[pathname] ?? PAGES[pathname.replace(/\/$/, '')]) && pathname !== '/favicon.ico') {
+    res.writeHead(200, {'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-cache'});
+    return res.end(req.method === 'HEAD' ? '' : FRAME(req.url.replace(/"/g, '%22')));
+  }
   let rel = PAGES[pathname] ?? PAGES[pathname.replace(/\/$/, '')] ?? decodeURIComponent(pathname).replace(/^\/+/, '');
   let file = path.resolve(DIST, rel);
   if (!file.startsWith(DIST + path.sep)) return json(res, 403, {error: 'FORBIDDEN'});
